@@ -90,6 +90,12 @@ O painel organiza vários eventos, seus estados e os acessos às ações de edi�
 
 A visão de check-in permite localizar convidados, acompanhar totais e registrar entradas individualmente.
 
+### Checkin com qrcode
+
+![check-in](media/screenshots/08-ingressos.png)
+
+O check-in por QR Code torna a entrada dos convidados mais rápida, prática e segura.
+
 ## Tecnologias
 
 ### Aplicação
