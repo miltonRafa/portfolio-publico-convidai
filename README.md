@@ -1,137 +1,48 @@
-# Convidai
+﻿# Convidai
 
-Plataforma web para criar, publicar e gerenciar convites digitais, reunindo personalização, confirmações de presença, presentes e controle de entrada em uma experiência responsiva.
+O Convidai permite criar um site para cada evento e usar o mesmo endereço para compartilhar os detalhes da festa, receber confirmações de presença e organizar presentes. No dia do evento, a equipe de portaria pode conferir os ingressos individuais.
 
-**Status:** Em produção
+**Em produção** · [Acessar o Convidai](https://convidai.com)
 
-**Acesse:** [convidai.com](https://convidai.com)
+![Página inicial do Convidai com as opções de criar um convite e conhecer os modelos](media/screenshots/inicio-atual.png)
 
-![Editor do Convidai com formulário e prévia do convite](media/screenshots/03-editor.png)
+## Do modelo ao convite publicado
 
-## Sobre
+Quem organiza pode começar com um modelo e montar a página por blocos. Em um casamento, por exemplo, pode colocar o mapa logo após a cerimônia e encerrar com a lista de presentes. Para um aniversário infantil, pode abrir com um carrossel de fotos e incluir um mural para os convidados.
 
-Informações do evento, confirmações, sugestões de presentes e controle de entrada costumam ficar distribuídos entre diferentes ferramentas. O Convidai centraliza esse fluxo para pessoas que organizam casamentos, aniversários, formaturas, chás e outras celebrações.
+O editor permite reorganizar seções, usar imagens próprias, incorporar vídeos do YouTube ou Vimeo e ajustar cores e fontes. A prévia privada mostra o resultado em computador, tablet e celular antes da publicação.
 
-Quem organiza cria e publica o convite, acompanha seus eventos e administra convidados. Quem recebe acessa uma página compartilhável e adaptada ao celular para consultar os detalhes, responder ao RSVP e interagir com os recursos habilitados pelo anfitrião.
+## Demonstrações navegáveis
 
-## Principais funcionalidades
+### Casamento de Helena e Miguel
 
-### Criação e personalização
+O modelo reúne apresentação do casal, localização, confirmação de presença e presentes. [Abrir o convite de casamento](https://convidai.com/casamento-jardim-ia)
 
-- editor guiado em cinco etapas: modelo, dados, personalização, confirmação e presentes;
-- configuração de conteúdo, imagens, tipografia, cores e apresentação;
-- prévia do convite durante a edição.
+![Convite de demonstração de Helena e Miguel em computador](media/screenshots/casamento.png)
 
-### Gestão do evento
+### Primeiro aninho do Theo
 
-- múltiplos convites por conta;
-- estados de rascunho, publicação e ocultação;
-- edição e acompanhamento pelo painel responsivo.
+No celular, o convidado pode percorrer o álbum da família, consultar o local e acessar o mural. [Abrir o convite de aniversário](https://convidai.com/primeiro-aninho-ia)
 
-### Experiência do convidado
+<img src="media/screenshots/aniversario-mobile.png" width="320" alt="Convite de aniversário do Theo com o carrossel de fotos em tela de celular">
 
-- convite público compartilhável e responsivo;
-- informações do evento, confirmação de presença e lista de presentes no mesmo fluxo;
-- tickets individuais para convidados aprovados, quando habilitados.
+As imagens mostram a página inicial e os dois eventos fictícios oferecidos pelo próprio Convidai para demonstração.
 
-### RSVP e presentes
+## Presença, presentes e portaria
 
-- confirmação de presença com regras configuráveis;
-- aprovação manual opcional e controle dos participantes;
-- criação de listas, estoque e reserva de presentes com atualização transacional.
+| Recurso | Como funciona |
+| --- | --- |
+| Confirmação de presença | O convidado responde pelo navegador, sem precisar criar conta. Uma conta opcional permite guardar convites e consultá-los em outro aparelho. |
+| Carrinho de presentes | O convidado pode reunir vários itens em um pedido e consultar a chave Pix ou o link externo do anfitrião. O anfitrião recebe o valor diretamente e confere o pagamento. |
+| Entrega presencial | Quem prefere levar o presente pode reservar um item para entregar na festa. O anfitrião acompanha essas reservas separadamente dos pedidos de pagamento. |
+| Ingresso e check-in | Quando o anfitrião aprova a presença e libera o ingresso, o convidado pode recuperar seu QR Code em **Meus ingressos**. A portaria valida o código na entrada. |
 
-### Tickets e check-in
+## Publicação
 
-- tickets com QR Code;
-- validação manual ou por câmera;
-- registro de entrada e, quando habilitado, saída para reentrada;
-- visão operacional com busca, filtros e totais de presença.
+Novas contas elegíveis têm uma cortesia única de sete dias, contados a partir da primeira publicação elegível. Depois desse período, um plano vigente mantém o evento público.
 
-### Conta e pagamentos
+## Tecnologias e desenvolvimento
 
-- autenticação, recuperação de acesso, configurações e privacidade;
-- integração de pagamentos para contratação dos planos da plataforma.
+Next.js, React e TypeScript compõem a aplicação web. O projeto usa Tailwind CSS na interface e Firebase para autenticação, dados, armazenamento de imagens e hospedagem. A suíte de testes inclui Vitest, Firebase Emulator Suite e Playwright.
 
-## Demonstração visual
-
-### Conheça o produto
-
-![Página inicial do Convidai](media/screenshots/01-home.png)
-
-A página inicial apresenta a proposta do produto e direciona para a criação de convites ou para a demonstração pública.
-
-### Crie pelo computador ou celular
-
-![Editor do Convidai em celular](media/screenshots/04-editor-mobile.png)
-
-O fluxo de edição adapta os controles para telas menores, mantendo as etapas essenciais acessíveis.
-
-### Personalize a apresentação
-
-![Etapa de personalização do editor](media/screenshots/05-personalizacao.png)
-
-O editor reúne opções de tipografia, cores, tamanhos, fundo e sobreposição com uma prévia visual do resultado.
-
-### Configure confirmação e entrada
-
-![Configurações de RSVP, tickets e aprovação](media/screenshots/06-rsvp.png)
-
-O anfitrião define prazo, acompanhantes, aprovação de convidados e recursos de credenciamento antes de publicar.
-
-### Acompanhe seus eventos
-
-![Painel com múltiplos eventos](media/screenshots/02-painel.png)
-
-O painel organiza vários eventos, seus estados e os acessos às ações de edição e visibilidade.
-
-### Organize a entrada
-
-![Gestão de presença e check-in](media/screenshots/07-checkin.png)
-
-A visão de check-in permite localizar convidados, acompanhar totais e registrar entradas individualmente.
-
-### Checkin com qrcode
-
-![check-in](media/screenshots/08-ingressos.png)
-
-O check-in por QR Code torna a entrada dos convidados mais rápida, prática e segura.
-
-## Tecnologias
-
-### Aplicação
-
-Next.js, React e TypeScript.
-
-### Interface
-
-Tailwind CSS e componentes baseados em Radix UI.
-
-### Backend e dados
-
-Firebase Authentication, Cloud Firestore, Cloud Storage e Firebase Admin SDK.
-
-### Infraestrutura e proteção
-
-Firebase App Hosting, Firebase App Check e reCAPTCHA Enterprise.
-
-### Integrações
-
-Stripe para pagamentos e bibliotecas para geração e leitura de QR Code.
-
-### Qualidade
-
-Zod, Vitest e Firebase Emulator Suite. Veja [Qualidade e validações](docs/QUALITY.md).
-
-## Mais detalhes
-
-Uma descrição ampliada dos fluxos e da arquitetura funcional está em [Visão geral do produto](docs/PRODUCT_OVERVIEW.md).
-
-## Desenvolvimento
-
-Projeto desenvolvido por Milton Rafael de Souza Garcia.
-
-O código-fonte da aplicação é mantido em repositório privado. Este repositório público contém somente documentação e materiais de apresentação do projeto.
-
-## Acesso
-
-O Convidai está disponível em [https://convidai.com](https://convidai.com).
+Projeto desenvolvido por Milton Rafael de Souza Garcia. Este repositório público reúne documentação e imagens de apresentação. [Visão geral do produto](docs/PRODUCT_OVERVIEW.md) · [Qualidade e validações](docs/QUALITY.md)

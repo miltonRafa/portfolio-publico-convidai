@@ -1,4 +1,4 @@
-# Qualidade e validações
+﻿# Qualidade e validações
 
 O Convidai combina validações de entrada, regras de negócio, controles de acesso e testes automatizados no projeto privado.
 
@@ -11,7 +11,7 @@ O Convidai combina validações de entrada, regras de negócio, controles de ace
 
 ## Regras de negócio
 
-- somente convites publicados, pagos e dentro da validade podem ser expostos publicamente;
+- a publicação de eventos considera a cortesia disponível para contas elegíveis ou a vigência do plano;
 - a projeção pública limita os campos retornados e exclui dados internos do registro;
 - RSVP respeita configurações do evento, incluindo aprovação manual e dados obrigatórios;
 - reservas de presentes são transacionais e verificam a disponibilidade antes de atualizar o estoque;
@@ -31,3 +31,8 @@ O Convidai combina validações de entrada, regras de negócio, controles de ace
 O projeto privado mantém suítes com Vitest para regras de publicação e projeção pública, vínculo de pagamentos, configuração Firebase, cabeçalhos defensivos e comportamento da prévia responsiva.
 
 Também há testes de regras do Firestore e do Storage executáveis com o Firebase Emulator Suite, incluindo isolamento de acesso e operações servidoras críticas. Este portfólio não publica código de teste, detalhes de configuração nem métricas de cobertura.
+
+## Fluxos da versão atual
+
+Os testes do projeto também cobrem a política de cortesia, pedidos de presentes, comprovantes, recuperação de convites e renderização responsiva do mini-site. Os cenários de ponta a ponta em Playwright incluem a página inicial em diferentes telas, o editor de modelos e o RSVP.
+

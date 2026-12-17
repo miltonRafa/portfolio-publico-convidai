@@ -1,91 +1,28 @@
-# Convidai — visão geral do produto
+﻿# Visão geral do Convidai
 
-## Objetivo
+## Quem organiza
 
-O Convidai é uma aplicação web responsiva para criar, publicar e administrar convites digitais e acompanhar a jornada dos convidados até a entrada no evento.
+Cada evento tem um nome interno para identificação no painel e pode ter um título próprio no site. No editor, o anfitrião escolhe a ordem dos blocos e a aparência da página. Uma troca de modelo preserva textos e ordem das seções. Depois que o anfitrião adiciona imagens próprias, elas também são preservadas.
 
-**Status:** em produção em [convidai.com](https://convidai.com).
+Alguns blocos dependem dos dados do evento. A contagem regressiva precisa de um horário, o mapa precisa de um endereço e o vídeo precisa de um link compatível. O editor indica o que preencher antes de salvar. A prévia privada permite revisar o resultado em diferentes tamanhos de tela antes de compartilhar o endereço público.
 
-## Problema e público
+## Quem recebe o convite
 
-Pessoas que organizam casamentos, aniversários, formaturas, chás e outras celebrações precisam apresentar informações, receber confirmações, coordenar presentes e controlar a entrada. Quando essas tarefas ficam espalhadas, o acompanhamento se torna manual e sujeito a desencontros.
+O link compartilhado abre no navegador. O convidado consulta as informações e responde ao RSVP. Quando houver aprovação manual, o anfitrião decide sobre a participação. Uma conta opcional permite reunir convites e recuperar ingressos liberados.
 
-O produto atende principalmente anfitriões e organizadores de eventos. A experiência pública é destinada aos convidados, enquanto o painel concentra as tarefas de criação e operação.
+## Como os presentes chegam ao anfitrião
 
-## Solução
-
-A plataforma conecta três áreas em um único fluxo:
-
-1. criação e publicação do convite pelo anfitrião;
-2. acesso público, RSVP, presentes e tickets para o convidado;
-3. acompanhamento de confirmações e controle de entrada no painel.
-
-## Funcionalidades principais
-
-### Editor de convites
-
-O editor orienta a criação em cinco etapas: escolha de modelo, dados do evento, personalização visual, configurações de confirmação e presentes. A interface inclui prévia do convite e permite trabalhar com conteúdo, imagens, tipografia, cores e estilos.
-
-### Gestão de eventos
-
-Uma conta pode manter múltiplos convites. O painel diferencia rascunhos, eventos publicados e eventos ocultos, além de concentrar edição, visibilidade, confirmações e acesso ao check-in.
-
-### Convite público
-
-O convidado acessa o convite por link no navegador. A página apresenta os dados configurados pelo anfitrião e disponibiliza RSVP, lista de presentes e tickets conforme os recursos habilitados para o evento.
-
-### RSVP
-
-O fluxo registra a resposta do convidado e pode exigir dados adicionais configurados no convite. A aprovação pode ser automática ou ficar pendente para decisão do anfitrião. O painel permite acompanhar e moderar as confirmações.
-
-### Presentes
-
-O anfitrião cria e edita itens com quantidade disponível. O convidado pode reservar um item, e a atualização de estoque é realizada de forma transacional para impedir reservas além da disponibilidade.
-
-### Tickets e entrada
-
-Eventos podem emitir tickets individuais com QR Code para participantes aprovados. A operação de entrada oferece busca e registro manual, leitura por câmera, validação do ticket e controle opcional de saída e reentrada.
-
-### Conta e pagamentos
-
-A plataforma possui autenticação, recuperação de acesso, configurações de conta e controles de privacidade. A publicação de convites utiliza integração com a Stripe para contratação de planos.
-
-## Fluxos principais
-
-1. O anfitrião cria ou acessa sua conta.
-2. Inicia um convite e percorre as etapas do editor.
-3. Contrata um plano e publica o convite.
-4. Compartilha o link público com os convidados.
-5. Acompanha RSVP e reservas pelo painel.
-6. No evento, registra entradas manualmente ou valida tickets pelo scanner.
-
-## Arquitetura funcional em alto nível
-
-| Área | Responsabilidade |
+| Escolha do convidado | Acompanhamento pelo anfitrião |
 | --- | --- |
-| Aplicação web | Interfaces públicas, editor, painel e operação de entrada |
-| Serviços Firebase | Identidade, persistência de dados, armazenamento de imagens e hospedagem |
-| Rotas de servidor | Regras de acesso, validações, RSVP, reservas, tickets, check-in e pagamentos |
-| Stripe | Checkout e confirmação da contratação de planos |
-| QR Code | Geração de tickets e leitura no credenciamento |
+| Reservar para entregar pessoalmente | A reserva considera a quantidade disponível e identifica o item que será levado à festa. |
+| Montar um carrinho e fazer um pedido | O pedido reúne os itens com seus valores no momento da escolha. O convidado consulta as instruções de Pix ou o link externo, informa o pagamento e o anfitrião confere o recebimento. |
 
-Essa visão descreve apenas componentes divulgáveis e não inclui configurações internas, credenciais ou detalhes operacionais de segurança.
+No fluxo de Pix direto, o valor vai ao anfitrião. O Convidai registra o pedido e seu acompanhamento. A plataforma não cobra comissão sobre esses presentes.
 
-## Tecnologias
+## No dia do evento
 
-- Next.js, React e TypeScript;
-- Tailwind CSS e Radix UI;
-- Firebase Authentication, Cloud Firestore, Cloud Storage, Admin SDK, App Check e App Hosting;
-- reCAPTCHA Enterprise;
-- Stripe;
-- Zod;
-- Vitest e Firebase Emulator Suite;
-- geração e leitura de QR Code.
+Quando os ingressos estão habilitados e liberados, cada participante aprovado pode apresentar seu QR Code. A equipe de portaria pode escanear o ingresso ou localizar o participante para registrar a entrada. A saída e a reentrada dependem da configuração do evento.
 
-## Experiência responsiva
+## Acesso público
 
-As áreas públicas e os principais fluxos de gestão possuem layouts para desktop e celular. O editor reorganiza seus controles em telas menores, e o convite público prioriza a leitura e a interação pelo telefone.
-
-## Status atual
-
-O produto está em produção em [https://convidai.com](https://convidai.com). O código-fonte permanece em repositório privado.
+A primeira publicação elegível inicia a cortesia única de sete dias da conta. Editar, duplicar ou republicar o convite não reinicia o prazo. Após a cortesia, a continuidade da publicação depende de um plano vigente. [Conhecer o produto e os modelos públicos](https://convidai.com)
